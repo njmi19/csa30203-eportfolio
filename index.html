@@ -247,7 +247,7 @@
     h3 {
       font-family: "Space Grotesk", sans-serif;
       font-size: 1.08rem;
-      margin: 1.15rem 0 0.45rem;
+      margin: 1.25rem 0 0.5rem;
       color: #f8f7ff;
     }
 
@@ -255,6 +255,60 @@
     ul { margin: 0.4rem 0 1rem 1.3rem; }
     li { margin-bottom: 0.45rem; color: #e2dff2; }
     li strong { color: #ffffff; }
+
+    /* Photo cards and galleries */
+    .photo-box {
+      margin: 0.85rem 0 1.25rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem;
+      max-width: 440px;
+      transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
+    }
+
+    .photo-box:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-3px);
+    }
+
+    .photo-box img,
+    .photo-pair figure img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 9px;
+      display: block;
+      border: 1px solid rgba(167, 139, 250, 0.18);
+    }
+
+    .photo-pair {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin: 0.85rem 0 1.25rem;
+    }
+
+    .photo-pair figure {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.8rem;
+      margin: 0;
+      transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
+    }
+
+    .photo-pair figure:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-3px);
+    }
+
+    figcaption,
+    .photo-caption {
+      margin-top: 0.55rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
 
     .grid {
       display: grid;
@@ -403,6 +457,12 @@
       <strong>Diploma in Information Technology (Multimedia)</strong> in 2024, giving me a mix of visual design,
       media production, and computing foundations.
     </p>
+
+    <div class="photo-box">
+      <img src="meraya.jpeg" alt="Wan Muhammad Najmi Bin Wan Noor during Raya" />
+      <p class="photo-caption">About Me — Wan Muhammad Najmi Bin Wan Noor</p>
+    </div>
+
     <ul>
       <li><strong>Areas I Enjoy:</strong> Computer networking, network security, cybersecurity, security monitoring, vulnerability identification, troubleshooting, emerging tech developments, and seeing how organizations protect their networks and data.</li>
       <li><strong>Technical Skills &amp; Exposure:</strong> Basic networking and network security concepts, firewall fundamentals, Java programming exposure, IoT simulation using Wokwi and ESP32, MQTT fundamentals, Blynk datastream configuration, website testing, research and information gathering, and technical documentation.</li>
@@ -413,14 +473,42 @@
 
     <h3>Academic Experiences, Achievements &amp; Internship</h3>
     <ul>
+      <li><strong>Diploma Final Year Project (Emergency App for Kids):</strong> Built an emergency application for my diploma final year project designed to teach children what to do in emergency situations.</li>
+    </ul>
+
+    <div class="photo-box">
+      <img src="emergencyapp.jpeg" alt="Diploma Final Year Project Emergency App for Kids" />
+      <p class="photo-caption">Diploma Final Year Project — Emergency App Teaching Kids What to Do in Emergencies</p>
+    </div>
+
+    <ul>
       <li><strong>Network Security Fundamentals:</strong> Studied computer networking and network security fundamentals, worked on an academic healthcare data breach case study, explored firewall concepts and network protection, and learned how security weaknesses can affect organizations.</li>
       <li><strong>Security Management Case Study:</strong> Completed an academic case study on Touch 'n Go, examining security weaknesses, security management considerations, and why protecting systems and user data matters.</li>
       <li><strong>Distributed Computing System:</strong> Gained academic exposure to Java programming and worked on coursework covering distributed computing concepts.</li>
       <li><strong>IoT Project Using Wokwi:</strong> Practised IoT simulation with Wokwi and ESP32, worked with MQTT communication and Blynk datastream configuration, and debugged programming and simulation errors.</li>
       <li><strong>World Best Tester / Malaysia Testing Cup 2026:</strong> Tested the <strong>Meja Marmar</strong> food court web application across different pages and features, checked for bugs and usability issues, strengthened observation and analytical problem-solving skills, and placed <strong>76th in the Malaysia Testing Cup 2026 Malaysia Qualifier</strong>.</li>
-      <li><strong>Networking &amp; Research Exposure:</strong> Studied or gained academic exposure to Computer Network Security, Network and Security Fundamentals, Cryptography, Network Analysis and Design, Wireless Communication, Distributed Computing, and MANET and VANET research.</li>
-      <li><strong>Internship / Work Experience at Farmasi Ehsan Pasir Puteh:</strong> Worked in a media and promotional role—designing promotional materials to support medicine sales, editing posters and banners, and occasionally helping arrange medicine stock.</li>
     </ul>
+
+    <div class="photo-box">
+      <img src="malaysiatestingcup.jpeg" alt="Malaysia Testing Cup 2026 Certificate" />
+      <p class="photo-caption">Malaysia Testing Cup 2026 (Malaysia Qualifier) Certificate — 76th Place</p>
+    </div>
+
+    <ul>
+      <li><strong>Networking &amp; Research Exposure:</strong> Studied or gained academic exposure to Computer Network Security, Network and Security Fundamentals, Cryptography, Network Analysis and Design, Wireless Communication, Distributed Computing, and MANET and VANET research.</li>
+      <li><strong>Internship / Work Experience at Farmasi Ehsan Pasir Puteh:</strong> Worked in a media and promotional role—designing promotional visuals to support medicine sales, editing posters and banners, and occasionally helping arrange medicine.</li>
+    </ul>
+
+    <div class="photo-pair">
+      <figure>
+        <img src="arrangemedicine.jpeg" alt="Arranging medicine at Farmasi Ehsan Pasir Puteh" />
+        <figcaption>Arranging medicine stock at Farmasi Ehsan Pasir Puteh</figcaption>
+      </figure>
+      <figure>
+        <img src="rayafarmasi.jpeg" alt="With Farmasi Ehsan Pasir Puteh staff during Raya" />
+        <figcaption>With the Farmasi Ehsan Pasir Puteh team during Raya</figcaption>
+      </figure>
+    </div>
   </section>
 
   <!-- SECTION B -->
@@ -478,11 +566,11 @@
     </p>
     <p>
       <strong>How It Connects to My Background &amp; Interests:</strong> My Multimedia diploma trained me to pay
-      attention to visual details and create clean layouts and promotional graphics (which I also applied at
-      Farmasi Ehsan Pasir Puteh), while my degree at UniSZA introduced networking, cryptography, wireless
-      communication, MANET/VANET research, and case studies on healthcare data breaches and Touch 'n Go security
-      management. Testing the Meja Marmar app and running Wokwi/ESP32/MQTT simulations also reinforced how
-      careful checking and troubleshooting help catch issues early.
+      attention to visual details, build user-focused projects like my kids' emergency app, and create clean
+      promotional graphics (which I also applied at Farmasi Ehsan Pasir Puteh), while my degree at UniSZA
+      introduced networking, cryptography, wireless communication, MANET/VANET research, and case studies on
+      healthcare data breaches and Touch 'n Go security management. Testing the Meja Marmar app and running
+      Wokwi/ESP32/MQTT simulations also reinforced how careful checking and troubleshooting help catch issues early.
     </p>
     <p><strong>Where Network Security Is Relevant &amp; Key Responsibilities:</strong></p>
     <ul>
@@ -576,7 +664,7 @@
           <tr>
             <td><strong>Testing, Documentation &amp; Design</strong></td>
             <td>Developing</td>
-            <td>Meja Marmar testing (76th in Malaysia Testing Cup 2026 qualifier); Farmasi Ehsan Pasir Puteh design/poster work; technical notes</td>
+            <td>Diploma FYP kids' emergency app; Meja Marmar testing (76th in Malaysia Testing Cup 2026 qualifier); Farmasi Ehsan Pasir Puteh design/poster work</td>
             <td><span class="status-growing">Developing</span></td>
             <td>Connect structured bug-hunting habits and clear documentation directly to network security labs</td>
           </tr>
@@ -643,7 +731,7 @@
     <h2><span class="sec-tag">07</span> Personal Reflection</h2>
     <ul>
       <li><strong>What I learned about Network Security Engineering:</strong> It is about protecting how systems and people communicate across networks—not just knowing theory, but understanding how configurations, monitoring, and vulnerabilities play out in real environments.</li>
-      <li><strong>How my understanding of network security developed:</strong> Moving from a Multimedia IT diploma (completed in 2024) into Computer Network Security at UniSZA—and working through case studies like healthcare data breaches and Touch 'n Go, Wokwi/ESP32/MQTT simulations, and testing Meja Marmar—helped me see security as a connected set of technical and management choices rather than a single tool.</li>
+      <li><strong>How my understanding of network security developed:</strong> Moving from a Multimedia IT diploma (completed in 2024, where I also built an emergency app for kids) into Computer Network Security at UniSZA—and working through case studies like healthcare data breaches and Touch 'n Go, Wokwi/ESP32/MQTT simulations, and testing Meja Marmar—helped me see security as a connected set of technical and management choices rather than a single tool.</li>
       <li><strong>Existing skills that can help me enter this career:</strong> My curiosity, willingness to learn, troubleshooting habit in simulations and testing, attention to detail from design and testing work, and ability to write structured notes give me a helpful starting point.</li>
       <li><strong>My biggest competency gaps:</strong> Practical hands-on configuration (networks and firewalls), Wireshark traffic analysis, Linux administration, SIEM/incident response habits, security scripting, and cloud security basics are all areas where I still need much more practice.</li>
       <li><strong>What I intend to do next:</strong> Focus on building consistent weekly practice with networking fundamentals, simulation/lab exercises, Linux and Wireshark basics, and keeping my GitHub portfolio organized as I work toward an internship and my October 2028 graduation.</li>
@@ -656,11 +744,12 @@
     <h3>Academic Work, Achievements &amp; Experience</h3>
     <ul>
       <li><strong>Academic Background:</strong> Diploma in Information Technology (Multimedia), completed in 2024; currently enrolled in Bachelor of Science in Computer (Computer Network Security) with Honours, Faculty of Informatics and Computing, UniSZA (expected graduation: October 2028).</li>
+      <li><strong>Diploma Final Year Project:</strong> Emergency application for kids teaching children what to do in emergency situations (<code>emergencyapp.jpeg</code>).</li>
       <li><strong>Coursework &amp; Case Studies:</strong> Network Security Fundamentals (including a healthcare data breach case study and firewall concepts), Security Management Case Study (Touch 'n Go), Distributed Computing System (Java programming), and academic exposure to Cryptography, Network Analysis and Design, Wireless Communication, and MANET/VANET research.</li>
       <li><strong>IoT Simulation:</strong> Wokwi and ESP32 simulation work covering MQTT fundamentals, Blynk datastream configuration, and troubleshooting simulation/programming errors.</li>
-      <li><strong>Software Testing Achievement:</strong> Participated in World Best Tester / Malaysia Testing Cup 2026 testing the Meja Marmar food court application, achieving 76th place in the Malaysia Qualifier.</li>
-      <li><strong>Internship / Work Experience:</strong> Farmasi Ehsan Pasir Puteh — media/promotional tasks including designing promotional visuals for medicine sales, editing posters and banners, and occasionally arranging medicine.</li>
-      <li><strong>Evidence Slots to Attach Later:</strong> Diploma and academic records, Wokwi simulation screenshots, Meja Marmar testing notes/results, research/case study files, CV/resume, LinkedIn profile, and future internship/training certificates.</li>
+      <li><strong>Software Testing Achievement:</strong> Participated in World Best Tester / Malaysia Testing Cup 2026 testing the Meja Marmar food court application, achieving 76th place in the Malaysia Qualifier (<code>malaysiatestingcup.jpeg</code>).</li>
+      <li><strong>Internship / Work Experience:</strong> Farmasi Ehsan Pasir Puteh — media/promotional tasks including designing promotional visuals for medicine sales, editing posters and banners, and occasionally arranging medicine (<code>arrangemedicine.jpeg</code>, <code>rayafarmasi.jpeg</code>).</li>
+      <li><strong>Additional Evidence Slots:</strong> Diploma and academic records, Wokwi simulation screenshots, Meja Marmar testing notes/results, research/case study files, CV/resume, LinkedIn profile, and future internship/training certificates.</li>
     </ul>
 
     <h3>References &amp; Career Resources</h3>
