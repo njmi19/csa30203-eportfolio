@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Najmi | CSA30203 Individual E-Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #243247;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --border: #334155;
+      --good: #34d399;
+      --warn: #fbbf24;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b1120 0%, #172554 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 1.5rem 2.25rem;
+      text-align: center;
+    }
+    header .badge {
+      display: inline-block;
+      padding: 0.25rem 0.85rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.75rem;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.4rem; }
+    header p { color: var(--muted); max-width: 720px; margin: 0 auto; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem 0.75rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      transition: 0.2s;
+    }
+    nav a:hover { color: var(--accent); background: var(--accent-soft); }
+
+    main { max-width: 1020px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 { font-size: 1.08rem; margin: 1.1rem 0 0.45rem; color: #f8fafc; }
+    p { margin-bottom: 0.85rem; }
+    ul { margin: 0.4rem 0 1rem 1.3rem; }
+    li { margin-bottom: 0.35rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+    .card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem;
+    }
+    .card h3 { margin-top: 0; color: var(--accent); }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin: 0.15rem 0.25rem 0.15rem 0;
+    }
+    .highlight {
+      border-left: 3px solid var(--accent);
+      background: var(--surface-alt);
+      padding: 0.9rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1rem 0;
+    }
+
+    .table-wrap { overflow-x: auto; margin-top: 0.75rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.8rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #0f172a; color: var(--accent); font-weight: 600; }
+    tr:nth-child(even) td { background: rgba(15, 23, 42, 0.35); }
+
+    .status-minor { color: var(--good); font-weight: 600; }
+    .status-mod { color: var(--warn); font-weight: 600; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 1.5rem 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="badge">CSA30203 Special Topics in Computer Network Security</span>
+  <h1>Najmi — Individual E-Portfolio</h1>
+  <p>Final-Year Computer Network Security Student (UniSZA) | Aspiring IoT Security Engineer</p>
+</header>
+
+<nav>
+  <a href="#sec-a">(a) Background</a>
+  <a href="#sec-b">(b) Career Exploration</a>
+  <a href="#sec-c">(c) Selected Career</a>
+  <a href="#sec-d">(d) Future Prospects</a>
+  <a href="#sec-e">(e) Skills & Gaps</a>
+  <a href="#sec-f">(f) Development Plan</a>
+  <a href="#sec-g">(g) Reflection</a>
+  <a href="#sec-h">(h) Evidence & References</a>
+</nav>
+
+<main>
+
+  <!-- SECTION A -->
+  <section id="sec-a">
+    <h2>a) My Academic Background, Interests and Career Direction</h2>
+    <p>
+      I am <strong>Najmi</strong>, a Year 3 final-year undergraduate student in
+      <strong>Computer Network Security (Keselamatan Rangkaian Komputer)</strong> at
+      <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>. My academic focus sits at the intersection
+      of wireless network defense, hands-on embedded prototyping, and practical vulnerability testing.
+    </p>
+    <ul>
+      <li><strong>Computing Areas That Interest Me:</strong> Wireless intrusion detection (IEEE 802.11), IoT hardware security, packet inspection, web application security testing, and practical automation.</li>
+      <li><strong>Existing Technical Skills:</strong> ESP32 DevKit V1 / ESP8266 prototyping with Arduino IDE, Wokwi simulation, Wireshark packet analysis, Kali Linux, Burp Suite, DVWA (SQL injection &amp; DOM-based XSS), Blynk dashboards, and basic HTML/CSS/scripting.</li>
+      <li><strong>Existing Personal Skills:</strong> Step-by-step problem solving, clear documentation and explanation using plain language, collaborative teamwork, and pragmatic scope management during demos.</li>
+      <li><strong>Type of Work I Enjoy:</strong> Building and testing real hardware/network prototypes, watching live traffic to spot anomalies, breaking down vulnerabilities methodically, and turning complex security ideas into clear, actionable solutions.</li>
+      <li><strong>Initial Career Aspiration:</strong> To start as an <strong>IoT Security Engineer</strong> (or junior wireless/network security engineer focused on connected devices) where I can secure both embedded devices and the networks they rely on.</li>
+    </ul>
+  </section>
+
+  <!-- SECTION B -->
+  <section id="sec-b">
+    <h2>b) Career Exploration (3 Security-Related Pathways)</h2>
+    <p>
+      To make an informed career choice, I explored three security-related computing pathways that connect
+      to different layers of my current studies: <strong>IoT Security Engineer</strong>,
+      <strong>Network Security Engineer</strong>, and <strong>Application Security Engineer</strong>.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>1. IoT Security Engineer</h3>
+        <p><strong>Main Responsibilities:</strong> Securing connected hardware, microcontrollers, firmware, and wireless communication protocols; conducting threat modeling and penetration testing on IoT ecosystems; designing monitoring/alerting for rogue devices and anomalies.</p>
+        <p><strong>Technical Skills:</strong> Embedded systems (ESP32/ESP8266, ARM), wireless protocols (Wi-Fi/IEEE 802.11, BLE, MQTT, Zigbee), firmware analysis, packet capture (Wireshark), encryption/TLS, secure boot &amp; OTA updates.</p>
+        <p><strong>Personal/Professional Skills:</strong> Analytical troubleshooting, hardware-software bridging, documentation, ethical mindset, collaboration with hardware/network teams.</p>
+        <p><strong>Certifications/Qualifications:</strong> Bachelor's in Computer Network Security / Computer Science; CompTIA Security+, Certified Ethical Hacker (CEH), GIAC IoT/Embedded Security or vendor cloud IoT certs.</p>
+        <p><strong>Industries:</strong> Smart manufacturing, healthcare devices, smart home/building systems, automotive, telecommunications, energy &amp; utilities.</p>
+        <p><strong>Career Progression:</strong> Junior IoT/Embedded Tester &rarr; IoT Security Engineer &rarr; Senior IoT Security Architect &rarr; Head of Product Security.</p>
+      </div>
+
+      <div class="card">
+        <h3>2. Network Security Engineer</h3>
+        <p><strong>Main Responsibilities:</strong> Designing, deploying, and maintaining firewalls, IDS/IPS, VPNs, and wireless security controls; monitoring network traffic for intrusions; responding to network-layer incidents and enforcing segmentation.</p>
+        <p><strong>Technical Skills:</strong> Routing &amp; switching, TCP/IP, Wireshark, IDS/IPS tuning, firewalls, WPA3/802.1X, SIEM monitoring, vulnerability scanning.</p>
+        <p><strong>Personal/Professional Skills:</strong> Incident calmness, structured triage, clear reporting to non-technical stakeholders, teamwork in SOC/NOC environments.</p>
+        <p><strong>Certifications/Qualifications:</strong> Bachelor's in Network Security/IT; CompTIA Network+, CompTIA Security+, Cisco CCNA / CyberOps Associate, CCNP Security.</p>
+        <p><strong>Industries:</strong> Banking &amp; finance, ISPs/telcos, enterprise IT, government, managed security service providers (MSSPs).</p>
+        <p><strong>Career Progression:</strong> Network Technician / SOC Analyst &rarr; Network Security Engineer &rarr; Senior Network Security Architect &rarr; Security Operations Lead.</p>
+      </div>
+
+      <div class="card">
+        <h3>3. Application Security Engineer</h3>
+        <p><strong>Main Responsibilities:</strong> Identifying and fixing vulnerabilities in web apps and APIs (e.g., OWASP Top 10); running code reviews and dynamic/static testing (SAST/DAST); advising developers on secure coding and authentication.</p>
+        <p><strong>Technical Skills:</strong> Web technologies (HTML/JS/HTTP), Burp Suite, OWASP Top 10 (SQLi, XSS, CSRF), API security, authentication (OAuth/JWT), Git/CI-CD pipelines, scripting (Python).</p>
+        <p><strong>Personal/Professional Skills:</strong> Attention to detail, developer empathy, clear remediation writing, curiosity for exploratory bug hunting.</p>
+        <p><strong>Certifications/Qualifications:</strong> Bachelor's in CS/Software Engineering/Cybersecurity; Burp Suite Certified Practitioner (BSCP), eWPT, CompTIA Security+, CSSLP.</p>
+        <p><strong>Industries:</strong> FinTech, SaaS &amp; cloud companies, e-commerce, software consultancies, digital agencies.</p>
+        <p><strong>Career Progression:</strong> QA/AppSec Analyst &rarr; Application Security Engineer &rarr; Senior AppSec / Product Security Lead &rarr; AppSec Manager.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION C -->
+  <section id="sec-c">
+    <h2>c) My Selected Career and Its Relevance to Network Security</h2>
+    <div class="highlight">
+      <strong>Selected Career Pathway:</strong> IoT Security Engineer
+    </div>
+    <p>
+      <strong>Why I Selected This Career:</strong> Unlike purely software-based or purely infrastructure roles,
+      an IoT Security Engineer works right where <em>physical hardware</em> meets <em>wireless networking</em>.
+      I genuinely enjoy building tangible prototypes—wiring sensors, programming microcontrollers, and
+      watching live packets—rather than only working behind a dashboard.
+    </p>
+    <p>
+      <strong>Connection to My Interests &amp; Academic Background:</strong> This role directly extends what
+      I already build in my Year 3 Computer Network Security program at UniSZA. In my Final Year Project,
+      I am developing a lightweight <strong>Wireless Intrusion Detection System (WIDS) on an ESP32 DevKit V1</strong>
+      to monitor IEEE 802.11 management frames and detect deauthentication flood attacks, progressing toward
+      rogue access point and spoofing detection. Separately, I have prototyped a <strong>Smart Server Rack
+      Safety Monitor</strong> integrating sensors, indicators, a Blynk dashboard, and alert notifications.
+    </p>
+    <p>
+      <strong>How Network Security Applies &amp; Key Security Responsibilities:</strong>
+    </p>
+    <ul>
+      <li><strong>Wireless Protocol &amp; Frame Security:</strong> Monitoring IEEE 802.11 management frames (deauth/disassoc), detecting rogue APs and evil-twin spoofing, and enforcing strong Wi-Fi authentication (WPA3/802.1X).</li>
+      <li><strong>Device Authentication &amp; Encryption:</strong> Ensuring embedded nodes communicate over encrypted channels (TLS/DTLS, secure MQTT) rather than plaintext HTTP or default credentials.</li>
+      <li><strong>Network Segmentation &amp; Least Privilege:</strong> Isolating IoT devices onto dedicated VLANs so a compromised sensor cannot pivot into core enterprise networks.</li>
+      <li><strong>Firmware &amp; Supply Chain Integrity:</strong> Protecting over-the-air (OTA) update mechanisms and locking down debug interfaces (UART/JTAG) so attackers cannot extract secrets or inject malicious firmware.</li>
+      <li><strong>Automated Detection &amp; False-Positive Filtering:</strong> Distinguishing genuine wireless attacks from harmless ambient traffic (like nearby routers and personal hotspots in dense environments).</li>
+    </ul>
+  </section>
+
+  <!-- SECTION D -->
+  <section id="sec-d">
+    <h2>d) Future Prospects and Emerging Developments</h2>
+    <p>Two major developments are shaping the future of IoT Security Engineering:</p>
+
+    <h3>1. AI-Driven Intrusion Detection &amp; Cybersecurity Automation</h3>
+    <ul>
+      <li><strong>How it changes the career:</strong> Manual packet inspection does not scale when hundreds or thousands of sensors generate continuous traffic. Future IoT security engineers will increasingly configure lightweight ML/anomaly-detection models and automated alerting rules to spot subtle spoofing, botnet beaconing, or abnormal power/traffic spikes with fewer false positives.</li>
+      <li><strong>New knowledge/skills needed:</strong> Python data preprocessing, basic anomaly-detection/ML concepts (tinyML/edge AI for microcontrollers), log correlation, and automated incident response workflows.</li>
+    </ul>
+
+    <h3>2. Zero Trust Architecture &amp; Stricter IoT Privacy/Security Regulations</h3>
+    <ul>
+      <li><strong>How it changes the career:</strong> Traditional "trust everything inside the LAN" designs fail with IoT. Organizations are moving toward <em>Zero Trust</em> (never trust, always verify every device identity) alongside stricter product security standards and data-privacy regulations requiring secure-by-default hardware, signed firmware, and transparent vulnerability disclosure.</li>
+      <li><strong>New knowledge/skills needed:</strong> Public Key Infrastructure (PKI) and X.509 device certificates, hardware roots of trust / secure elements, identity-based micro-segmentation, and familiarity with IoT security baselines (e.g., OWASP IoT Top 10, NIST IR 8259, ETSI EN 303 645).</li>
+    </ul>
+  </section>
+
+  <!-- SECTION E -->
+  <section id="sec-e">
+    <h2>e) My Transferable Skills and Competency Gaps</h2>
+    <p>
+      Comparing my current capabilities against real entry-level IoT Security Engineer requirements helps
+      highlight where I am already strong and what I need to close before graduating.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Career Requirement</th>
+            <th>My Current Capability</th>
+            <th>Evidence</th>
+            <th>Gap</th>
+            <th>Improvement Needed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Wireless &amp; Network Analysis</strong><br/>(Wi-Fi frames, TCP/IP, traffic inspection)</td>
+            <td>Intermediate</td>
+            <td>FYP ESP32 WIDS deauthentication flood monitor; Wireshark &amp; Kali Linux labs</td>
+            <td><span class="status-minor">Minor</span></td>
+            <td>Deepen automated rogue AP/spoofing detection and false-positive filtering in dense Wi-Fi environments</td>
+          </tr>
+          <tr>
+            <td><strong>Embedded / IoT Prototyping</strong><br/>(Microcontrollers, sensors, dashboards)</td>
+            <td>Intermediate</td>
+            <td>ESP32 DevKit V1 / ESP8266 projects (Arduino IDE), Wokwi sims, Smart Server Rack Safety Monitor</td>
+            <td><span class="status-minor">Minor</span></td>
+            <td>Move beyond prototyping to hardened firmware (secure boot, encrypted storage, disabling debug ports)</td>
+          </tr>
+          <tr>
+            <td><strong>Web / App &amp; Vulnerability Testing</strong><br/>(OWASP mindset, bug hunting)</td>
+            <td>Beginner–Intermediate</td>
+            <td>DVWA &amp; Burp Suite lab (SQLi, DOM XSS); phishing simulation lab; Malaysia Testing Cup 2026 qualifier</td>
+            <td><span class="status-minor">Minor</span></td>
+            <td>Apply API/web testing skills specifically to IoT companion dashboards and MQTT/REST endpoints</td>
+          </tr>
+          <tr>
+            <td><strong>Secure Communication &amp; PKI</strong><br/>(TLS, certificates, MQTT auth)</td>
+            <td>Beginner</td>
+            <td>Coursework fundamentals in network security</td>
+            <td><span class="status-mod">Moderate</span></td>
+            <td>Implement TLS/SSL, X.509 device certs, and authenticated MQTT brokers in hands-on ESP32 labs</td>
+          </tr>
+          <tr>
+            <td><strong>Security Scripting &amp; Automation</strong><br/>(Python for parsing/analysis)</td>
+            <td>Beginner–Intermediate</td>
+            <td>Arduino C++ sketches and basic scripting</td>
+            <td><span class="status-mod">Moderate</span></td>
+            <td>Build Python scripts to parse PCAP/serial logs, classify alerts, and automate report generation</td>
+          </tr>
+          <tr>
+            <td><strong>Communication &amp; Documentation</strong><br/>(Explaining risks clearly)</td>
+            <td>Strong</td>
+            <td>14-slide FYP demo presentation to supervisor; collaborative Arup deepfake fraud report &amp; infographic; step-by-step lab tutorials</td>
+            <td><span class="status-minor">Minor</span></td>
+            <td>Translate academic documentation into concise, executive-ready security assessment reports</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION F -->
+  <section id="sec-f">
+    <h2>f) My Personal Career Development Plan</h2>
+    <p>A realistic, measurable roadmap covering the next 12 months as I transition from final-year student to junior IoT Security Engineer:</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Goal</th>
+            <th>Action</th>
+            <th>Expected Evidence</th>
+            <th>Timeline</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Upgrade FYP WIDS to reduce false positives</strong></td>
+            <td>Extend my ESP32 deauth monitor with automated traffic analysis and rogue AP/spoofing detection, filtering out legitimate nearby routers and hotspots.</td>
+            <td>Updated GitHub code, testbed comparison logs, and live demo video</td>
+            <td>Months 1–3</td>
+          </tr>
+          <tr>
+            <td><strong>Close TLS/MQTT &amp; device-auth gap</strong></td>
+            <td>Rebuild one IoT prototype connection using MQTT over TLS with client certificates and role-based access instead of plaintext/basic auth.</td>
+            <td>Working ESP32 + Wireshark capture proving encrypted traffic &amp; short write-up</td>
+            <td>Months 2–4</td>
+          </tr>
+          <tr>
+            <td><strong>Strengthen Python automation skills</strong></td>
+            <td>Complete a focused Python-for-security mini-project that reads serial/PCAP logs from the ESP32 WIDS and summarizes attack events automatically.</td>
+            <td>Public GitHub repository with documented Python script and sample output</td>
+            <td>Months 3–5</td>
+          </tr>
+          <tr>
+            <td><strong>Earn an industry-recognized security credential</strong></td>
+            <td>Follow a structured study plan and sit for an entry-level certification such as CompTIA Security+ (or Cisco CCNA / CyberOps Associate).</td>
+            <td>Official exam pass badge / certificate linked on CV and LinkedIn</td>
+            <td>Months 6–9</td>
+          </tr>
+          <tr>
+            <td><strong>Build job-ready professional presence</strong></td>
+            <td>Polish GitHub repositories with clean READMEs, update CV/LinkedIn with FYP &amp; Malaysia Testing Cup 2026 experience, and apply to IoT/network security internships or graduate roles.</td>
+            <td>Updated LinkedIn profile, CV PDF, and tracker of submitted applications</td>
+            <td>Months 9–12</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION G -->
+  <section id="sec-g">
+    <h2>g) Personal Reflection</h2>
+    <ul>
+      <li><strong>What I learned about my selected career:</strong> IoT Security Engineering is much broader than just writing firmware or running scans. It requires thinking across the entire chain—physical hardware, wireless frames, cloud/dashboard APIs, and human-friendly alerting.</li>
+      <li><strong>How my understanding of network security has changed:</strong> Earlier in my studies, I mostly viewed network security as configuring routers, firewalls, and lab tools. Building a live ESP32 WIDS and preparing a real demonstration taught me that <em>noise, false positives, and practical usability</em> matter just as much as detecting an attack in a controlled lab.</li>
+      <li><strong>Existing skills that help me enter this career:</strong> My hands-on ESP32/ESP8266 prototyping, Wireshark/Kali Linux workflow, structured debugging, and ability to explain technical topics in plain language give me a strong practical foundation.</li>
+      <li><strong>My most important competency gap:</strong> Implementing production-grade <strong>secure communication and device identity</strong> (TLS, X.509 certificates, PKI, and authenticated MQTT) alongside stronger Python automation for analyzing captured traffic.</li>
+      <li><strong>First action I am personally committed to taking:</strong> Over the next two months, I am committing to documenting and publishing my ESP32 WIDS progress on GitHub while testing at least one encrypted MQTT/TLS communication flow on my own testbed.</li>
+    </ul>
+  </section>
+
+  <!-- SECTION H -->
+  <section id="sec-h">
+    <h2>h) Supporting Evidence and References</h2>
+    <h3>Personal Projects &amp; Academic Evidence</h3>
+    <ul>
+      <li><strong>Final Year Project (FYP):</strong> Lightweight ESP32 DevKit V1 Wireless Intrusion Detection System (WIDS) — 14-slide progress presentation and live IEEE 802.11 deauthentication flood monitoring demo (December 2026).</li>
+      <li><strong>IoT Hardware Prototype:</strong> Smart Server Rack Safety Monitor (sensors, indicators, Blynk dashboard, and Telegram/Gmail alerts).</li>
+      <li><strong>Web &amp; Network Security Labs:</strong> Kali Linux, Wireshark, Burp Suite, and DVWA labs covering SQL injection, DOM-based XSS, and phishing awareness simulation (October–November 2026).</li>
+      <li><strong>Competition &amp; Collaborative Work:</strong> Malaysia Testing Cup 2026 – Malaysia Qualifier (World Best Tester, exploratory bug hunting &amp; formal Test Plan); Collaborative Special Topic Report &amp; Infographic on the 2024 Arup deepfake fraud case (December 2026).</li>
+      <li><strong>Profile &amp; Portfolio Links:</strong> GitHub: <code>github.com/njmi19</code> | <em>(Add your LinkedIn URL, CV PDF, and screenshots of real job ads/certificates here before final submission.)</em></li>
+    </ul>
+
+    <h3>Industry Standards &amp; References</h3>
+    <ul>
+      <li>OWASP Foundation — <em>OWASP Internet of Things (IoT) Top 10</em> (reference for common IoT vulnerabilities and secure defaults).</li>
+      <li>NIST — <em>Foundational Cybersecurity Activities for IoT Device Manufacturers (NIST IR 8259)</em>.</li>
+      <li>ETSI — <em>ETSI EN 303 645: Cyber Security for Consumer Internet of Things</em>.</li>
+      <li>IEEE — <em>IEEE 802.11 Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications</em> (management frames and deauthentication mechanisms).</li>
+      <li>CompTIA — <em>CompTIA Security+ Certification Exam Objectives</em> &amp; Cisco — <em>CCNA / CyberOps Associate</em> pathways.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Najmi | CSA30203 Special Topics in Computer Network Security — Individual E-Portfolio (UniSZA)
+</footer>
+
+</body>
+</html>
