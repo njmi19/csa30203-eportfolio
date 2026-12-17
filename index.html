@@ -38,6 +38,7 @@
       position: relative;
     }
 
+    /* Soft ambient background glow */
     .bg-orb {
       position: fixed;
       border-radius: 50%;
@@ -68,6 +69,7 @@
       100% { transform: translate(32px, 24px) scale(1.06); }
     }
 
+    /* Scroll progress bar */
     .progress-bar {
       position: fixed;
       top: 0;
@@ -343,17 +345,8 @@
     tbody tr { transition: background 0.2s ease; }
     tbody tr:hover { background: rgba(167, 139, 250, 0.07); }
 
-    .status-minor { color: var(--emerald); font-weight: 600; }
-    .status-mod { color: #e9d5ff; font-weight: 600; }
-
-    code {
-      background: rgba(16, 14, 29, 0.9);
-      border: 1px solid var(--border);
-      padding: 0.15rem 0.45rem;
-      border-radius: 6px;
-      color: var(--violet-bright);
-      font-size: 0.88em;
-    }
+    .status-growing { color: var(--emerald); font-weight: 600; }
+    .status-early { color: #e9d5ff; font-weight: 600; }
 
     footer {
       text-align: center;
@@ -383,7 +376,7 @@
   <img src="passportpic.jpeg" alt="Wan Muhammad Najmi Bin Wan Noor" class="avatar" />
   <h1>Individual E-Portfolio</h1>
   <p class="student-name">Wan Muhammad Najmi Bin Wan Noor</p>
-  <p class="subtitle">Final-Year Computer Network Security Student (UniSZA) &bull; Aspiring IoT Security Engineer</p>
+  <p class="subtitle">Computer Network Security Student, Faculty of Informatics and Computing (UniSZA) &bull; Expected Graduation: October 2028</p>
 </header>
 
 <nav id="topNav">
@@ -399,20 +392,34 @@
 
 <main>
 
+  <!-- SECTION A -->
   <section id="sec-a">
     <h2><span class="sec-tag">01</span> My Academic Background, Interests and Career Direction</h2>
     <p>
-      I'm <strong>Wan Muhammad Najmi Bin Wan Noor</strong>, a final-year Year 3 student taking
-      <strong>Computer Network Security (Keselamatan Rangkaian Komputer)</strong> at
-      <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>. Over the past few semesters, I realized I enjoy
-      the hands-on side of cybersecurity the most—especially where wireless networks and small hardware devices meet.
+      I'm <strong>Wan Muhammad Najmi Bin Wan Noor</strong> (Najmi), an undergraduate student in the
+      <strong>Faculty of Informatics and Computing</strong> at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>,
+      pursuing a <strong>Bachelor of Science in Computer (Computer Network Security) with Honours</strong>
+      (expected graduation: <strong>October 2028</strong>). Before this degree, I completed a
+      <strong>Diploma in Information Technology (Multimedia)</strong> in 2024, giving me a mix of visual design,
+      media production, and computing foundations.
     </p>
     <ul>
-      <li><strong>Areas I Enjoy:</strong> Wireless intrusion detection (IEEE 802.11), IoT hardware security, packet inspection, web vulnerability testing, and building small automation tools.</li>
-      <li><strong>Technical Skills I Have Now:</strong> Prototyping with ESP32 DevKit V1 and ESP8266 in Arduino IDE, circuit simulation in Wokwi, inspecting traffic in Wireshark, using Kali Linux, Burp Suite, and DVWA (SQL injection &amp; DOM-based XSS), setting up Blynk dashboards, plus basic HTML, CSS, and scripting.</li>
-      <li><strong>Soft Skills:</strong> Breaking problems down step by step instead of rushing, writing clear lab notes in plain language, working well in group assignments, and keeping project demos realistic so they actually work live.</li>
-      <li><strong>Type of Work That Suits Me:</strong> Building and testing real prototypes, watching live network traffic to see what's actually going on, hunting for flaws carefully, and explaining technical stuff without drowning people in jargon.</li>
-      <li><strong>Where I Want to Start:</strong> I'm aiming to start my career as an <strong>IoT Security Engineer</strong> (or a junior network/wireless security role that deals with connected devices).</li>
+      <li><strong>Areas I Enjoy:</strong> Computer networking, network security, cybersecurity, security monitoring, vulnerability identification, troubleshooting, emerging tech developments, and seeing how organizations protect their networks and data.</li>
+      <li><strong>Technical Skills &amp; Exposure:</strong> Basic networking and network security concepts, firewall fundamentals, Java programming exposure, IoT simulation using Wokwi and ESP32, MQTT fundamentals, Blynk datastream configuration, website testing, research and information gathering, and technical documentation.</li>
+      <li><strong>Personal Skills:</strong> Willingness to learn, adaptability, critical thinking, attention to detail, independent learning, and investigating technical problems step by step.</li>
+      <li><strong>Type of Work That Suits Me:</strong> Learning how networks behave, spotting security weak points, troubleshooting simulation or testing issues, and doing structured coursework and research while building practical skills over time.</li>
+      <li><strong>Initial Career Direction:</strong> Working toward a role as a <strong>Network Security Engineer</strong> as I continue building my technical depth and hands-on experience.</li>
+    </ul>
+
+    <h3>Academic Experiences, Achievements &amp; Internship</h3>
+    <ul>
+      <li><strong>Network Security Fundamentals:</strong> Studied computer networking and network security fundamentals, worked on an academic healthcare data breach case study, explored firewall concepts and network protection, and learned how security weaknesses can affect organizations.</li>
+      <li><strong>Security Management Case Study:</strong> Completed an academic case study on Touch 'n Go, examining security weaknesses, security management considerations, and why protecting systems and user data matters.</li>
+      <li><strong>Distributed Computing System:</strong> Gained academic exposure to Java programming and worked on coursework covering distributed computing concepts.</li>
+      <li><strong>IoT Project Using Wokwi:</strong> Practised IoT simulation with Wokwi and ESP32, worked with MQTT communication and Blynk datastream configuration, and debugged programming and simulation errors.</li>
+      <li><strong>World Best Tester / Malaysia Testing Cup 2026:</strong> Tested the <strong>Meja Marmar</strong> food court web application across different pages and features, checked for bugs and usability issues, strengthened observation and analytical problem-solving skills, and placed <strong>76th in the Malaysia Testing Cup 2026 Malaysia Qualifier</strong>.</li>
+      <li><strong>Networking &amp; Research Exposure:</strong> Studied or gained academic exposure to Computer Network Security, Network and Security Fundamentals, Cryptography, Network Analysis and Design, Wireless Communication, Distributed Computing, and MANET and VANET research.</li>
+      <li><strong>Internship / Work Experience at Farmasi Ehsan Pasir Puteh:</strong> Worked in a media and promotional role—designing promotional materials to support medicine sales, editing posters and banners, and occasionally helping arrange medicine stock.</li>
     </ul>
   </section>
 
@@ -420,39 +427,38 @@
   <section id="sec-b">
     <h2><span class="sec-tag">02</span> Career Exploration (3 Security-Related Pathways)</h2>
     <p>
-      Before settling on one role, I compared three career paths that match different parts of what I've been
-      studying and building so far: <strong>IoT Security Engineer</strong>, <strong>Network Security Engineer</strong>,
-      and <strong>Application Security Engineer</strong>.
+      To understand where my degree and interests can take me, I explored three cybersecurity career pathways:
+      <strong>Network Security Engineer</strong>, <strong>SOC Analyst</strong>, and <strong>Cloud Security Engineer</strong>.
     </p>
     <div class="grid">
       <div class="card">
-        <h3>1. IoT Security Engineer</h3>
-        <p><strong>What they do:</strong> Keep connected devices, microcontrollers, firmware, and wireless links safe from attacks. This includes threat modeling, testing IoT setups, and setting up alerts when rogue devices or weird traffic show up.</p>
-        <p><strong>Technical Skills:</strong> Embedded boards (ESP32/ESP8266, ARM), wireless protocols (Wi-Fi/IEEE 802.11, BLE, MQTT, Zigbee), firmware checks, Wireshark packet capture, TLS encryption, secure boot &amp; OTA updates.</p>
-        <p><strong>Personal Skills:</strong> Patient troubleshooting, bridging hardware and software sides, good documentation, and working closely with hardware/network teammates.</p>
-        <p><strong>Qualifications &amp; Certs:</strong> Degree in Network Security or CS; CompTIA Security+, CEH, or IoT/embedded security certifications.</p>
-        <p><strong>Industries:</strong> Smart manufacturing, healthcare tech, smart homes/buildings, automotive, telcos, and energy/utilities.</p>
-        <p><strong>Career Path:</strong> Junior IoT Tester &rarr; IoT Security Engineer &rarr; Senior IoT Security Architect &rarr; Product Security Lead.</p>
+        <h3>1. Network Security Engineer</h3>
+        <p><strong>Job Responsibilities:</strong> Help protect organizational networks, monitor network activity, identify vulnerabilities, configure security controls such as firewalls and segmentation, and assist in responding to security incidents.</p>
+        <p><strong>Technical Skills:</strong> TCP/IP and routing/switching basics, firewall configuration, intrusion detection/prevention, network traffic analysis, VPNs, and security monitoring.</p>
+        <p><strong>Personal &amp; Professional Skills:</strong> Analytical troubleshooting, attention to detail, clear documentation, teamwork, and steady learning.</p>
+        <p><strong>Qualifications &amp; Certs:</strong> Bachelor's degree in Computer Network Security or related IT field; entry-to-mid pathways often look toward Cisco CCNA, CompTIA Security+, or vendor network security certifications.</p>
+        <p><strong>Industries:</strong> Enterprise IT, banking and finance, telecommunications, healthcare, government, and managed security services.</p>
+        <p><strong>Career Progression:</strong> Junior Network / Security Support &rarr; Network Security Engineer &rarr; Senior Network Security Engineer &rarr; Network Security Architect.</p>
       </div>
 
       <div class="card">
-        <h3>2. Network Security Engineer</h3>
-        <p><strong>What they do:</strong> Set up and look after firewalls, IDS/IPS, VPNs, and Wi-Fi security controls. They monitor live traffic, handle network-level incidents, and separate networks properly so one breach doesn't spread everywhere.</p>
-        <p><strong>Technical Skills:</strong> Routing &amp; switching, TCP/IP, Wireshark, IDS/IPS tuning, firewalls, WPA3/802.1X, SIEM tools, and vulnerability scanning.</p>
-        <p><strong>Personal Skills:</strong> Staying calm during incidents, structured triage, explaining issues clearly to non-tech teams, and collaborating in SOC/NOC teams.</p>
-        <p><strong>Qualifications &amp; Certs:</strong> Degree in Network Security/IT; CompTIA Network+, Security+, Cisco CCNA / CyberOps Associate, or CCNP Security.</p>
-        <p><strong>Industries:</strong> Banks &amp; finance, ISPs/telcos, enterprise IT, government agencies, and managed security providers (MSSPs).</p>
-        <p><strong>Career Path:</strong> Network Tech / SOC Analyst &rarr; Network Security Engineer &rarr; Senior Security Architect &rarr; Security Ops Lead.</p>
+        <h3>2. SOC Analyst</h3>
+        <p><strong>Job Responsibilities:</strong> Monitor security alerts and logs, triage suspicious events, investigate potential intrusions, document findings, and escalate confirmed incidents to response teams.</p>
+        <p><strong>Technical Skills:</strong> SIEM tools, log analysis, basic network traffic inspection, threat awareness, and incident triage procedures.</p>
+        <p><strong>Personal &amp; Professional Skills:</strong> Alertness, structured note-taking, calm problem-solving, and clear communication during escalations.</p>
+        <p><strong>Qualifications &amp; Certs:</strong> Computing or cybersecurity degree; CompTIA Security+, Cisco CyberOps Associate, or blue-team fundamentals training.</p>
+        <p><strong>Industries:</strong> MSSPs, financial institutions, large enterprises, telcos, and government security centers.</p>
+        <p><strong>Career Progression:</strong> Tier 1 SOC Analyst &rarr; Tier 2 Incident Responder / Analyst &rarr; Threat Hunter or Security Engineer.</p>
       </div>
 
       <div class="card">
-        <h3>3. Application Security Engineer</h3>
-        <p><strong>What they do:</strong> Find and fix security bugs in web apps and APIs (like OWASP Top 10 issues), run SAST/DAST scans, review code, and help developers write safer authentication and features.</p>
-        <p><strong>Technical Skills:</strong> Web basics (HTML/JS/HTTP), Burp Suite, OWASP Top 10 (SQLi, XSS, CSRF), API security, OAuth/JWT, Git/CI-CD, and Python scripting.</p>
-        <p><strong>Personal Skills:</strong> Good eye for small details, communicating fixes without blaming developers, and curiosity for exploratory bug hunting.</p>
-        <p><strong>Qualifications &amp; Certs:</strong> Degree in CS, Software Engineering, or Cybersecurity; Burp Suite Certified Practitioner (BSCP), eWPT, Security+, or CSSLP.</p>
-        <p><strong>Industries:</strong> FinTech, SaaS/cloud companies, e-commerce, software consultancies, and digital agencies.</p>
-        <p><strong>Career Path:</strong> QA / AppSec Analyst &rarr; AppSec Engineer &rarr; Senior AppSec Lead &rarr; AppSec Manager.</p>
+        <h3>3. Cloud Security Engineer</h3>
+        <p><strong>Job Responsibilities:</strong> Help secure cloud networks, identity and access controls, virtual private clouds, configurations, and cloud-hosted workloads.</p>
+        <p><strong>Technical Skills:</strong> Cloud networking fundamentals, IAM concepts, security groups/network ACLs, encryption basics, and automation scripting.</p>
+        <p><strong>Personal &amp; Professional Skills:</strong> Adaptability, system-level thinking, careful configuration review, and continuous self-study.</p>
+        <p><strong>Qualifications &amp; Certs:</strong> Degree in IT/Cybersecurity; foundational cloud and security credentials such as CompTIA Security+ or entry cloud security certifications.</p>
+        <p><strong>Industries:</strong> Cloud service providers, SaaS companies, e-commerce, fintech, and digital enterprises.</p>
+        <p><strong>Career Progression:</strong> Cloud / Systems Associate &rarr; Cloud Security Engineer &rarr; Senior Cloud Security Specialist / Architect.</p>
       </div>
     </div>
   </section>
@@ -461,46 +467,48 @@
   <section id="sec-c">
     <h2><span class="sec-tag">03</span> My Selected Career and Its Relevance to Network Security</h2>
     <div class="highlight">
-      <strong>Selected Career Pathway:</strong> IoT Security Engineer
+      <strong>Selected Career Pathway:</strong> Network Security Engineer
     </div>
     <p>
-      <strong>Why I picked this role:</strong> Compared to purely software or purely office-infrastructure jobs,
-      IoT security lets me work right where <em>real hardware</em> meets <em>wireless networking</em>. I like
-      being able to wire up a board, flash code, watch live packets move across the air, and see my fix work
-      in real time.
+      <strong>Why I Selected This Career:</strong> <strong>Network Security Engineer</strong> fits my degree title
+      and core interests best because it centers on protecting networks, watching network activity, spotting
+      vulnerabilities, configuring security controls, and handling incidents. Since I am still a student
+      building my practical skills, I see this as a clear long-term direction to grow into rather than a role
+      I can step into as a fully seasoned engineer on day one.
     </p>
     <p>
-      <strong>How it fits my studies &amp; projects:</strong> This role connects directly to my Year 3 work at
-      UniSZA. For my Final Year Project, I'm building a lightweight <strong>Wireless Intrusion Detection System (WIDS)
-      on an ESP32 DevKit V1</strong> that monitors IEEE 802.11 management frames to catch deauthentication flood
-      attacks, with plans to expand into rogue access point and spoofing detection. On the side, I also built a
-      <strong>Smart Server Rack Safety Monitor</strong> with sensors, indicators, a Blynk dashboard, and alert notifications.
+      <strong>How It Connects to My Background &amp; Interests:</strong> My Multimedia diploma trained me to pay
+      attention to visual details and create clean layouts and promotional graphics (which I also applied at
+      Farmasi Ehsan Pasir Puteh), while my degree at UniSZA introduced networking, cryptography, wireless
+      communication, MANET/VANET research, and case studies on healthcare data breaches and Touch 'n Go security
+      management. Testing the Meja Marmar app and running Wokwi/ESP32/MQTT simulations also reinforced how
+      careful checking and troubleshooting help catch issues early.
     </p>
-    <p><strong>Where network security comes in:</strong></p>
+    <p><strong>Where Network Security Is Relevant &amp; Key Responsibilities:</strong></p>
     <ul>
-      <li><strong>Wireless Frame Security:</strong> Watching IEEE 802.11 management frames (deauth/disassoc), spotting rogue APs or evil twins, and enforcing stronger Wi-Fi auth like WPA3 or 802.1X.</li>
-      <li><strong>Encryption &amp; Device Auth:</strong> Making sure small sensors send data over encrypted links (TLS/DTLS, secure MQTT) instead of plaintext HTTP or default passwords.</li>
-      <li><strong>Network Segmentation:</strong> Putting IoT devices on separate VLANs so if one cheap sensor gets hacked, it can't easily reach the rest of the network.</li>
-      <li><strong>Firmware Safety:</strong> Protecting over-the-air (OTA) updates and locking down debug pins (UART/JTAG) so attackers can't pull secrets or load tampered firmware.</li>
-      <li><strong>Filtering False Positives:</strong> Separating real attacks from harmless nearby Wi-Fi noise (like normal routers and phone hotspots in crowded hostels or buildings).</li>
+      <li><strong>Network Protection &amp; Segmentation:</strong> Keeping internal traffic, sensitive systems, and connected devices separated so a single issue cannot easily spread across a network.</li>
+      <li><strong>Firewall &amp; Access Controls:</strong> Applying firewall rules and access policies to allow legitimate traffic while blocking unauthorized connections.</li>
+      <li><strong>Traffic Monitoring &amp; Anomaly Detection:</strong> Observing network flows and logs to spot unusual patterns, misconfigurations, or potential attacks.</li>
+      <li><strong>Vulnerability Identification &amp; Hardening:</strong> Reviewing setups and case studies to see how weak configurations or poor management lead to breaches.</li>
+      <li><strong>Incident Response Support:</strong> Helping contain, investigate, and document network security events alongside teammates.</li>
     </ul>
   </section>
 
   <!-- SECTION D -->
   <section id="sec-d">
     <h2><span class="sec-tag">04</span> Future Prospects and Emerging Developments</h2>
-    <p>Two big trends are going to shape what IoT Security Engineers deal with over the next few years:</p>
+    <p>Two major developments will shape Network Security Engineering as I finish my degree and enter the workforce:</p>
 
-    <h3>1. AI-Assisted Detection &amp; Automation</h3>
+    <h3>1. Artificial Intelligence in Cybersecurity &amp; Security Automation</h3>
     <ul>
-      <li><strong>How it changes the job:</strong> Nobody can manually inspect packets when hundreds or thousands of sensors are talking all day. Engineers will rely more on lightweight anomaly-detection models and automated alert rules to catch weird traffic spikes, botnets, or spoofing without getting buried in false alarms.</li>
-      <li><strong>Skills I'll need to pick up:</strong> Cleaning and analyzing data with Python, understanding basic edge-AI/anomaly-detection concepts, reading correlated logs, and automating simple alert responses.</li>
+      <li><strong>How it may change the role:</strong> Growing traffic volumes and faster attacks mean teams increasingly use AI-assisted analytics and automated playbooks to sort routine alerts and flag unusual behavior faster. Network security engineers will spend more time verifying alerts, tuning rules, and checking that automation does not miss real threats.</li>
+      <li><strong>What to learn to prepare:</strong> Basic scripting (such as Python), reading security logs and network data clearly, understanding how alerts are generated, and questioning automated outputs rather than trusting them blindly.</li>
     </ul>
 
-    <h3>2. Zero Trust &amp; Stricter IoT Security Rules</h3>
+    <h3>2. Zero Trust Architecture &amp; Cloud/Hybrid Networking</h3>
     <ul>
-      <li><strong>How it changes the job:</strong> The old idea of "if it's inside the Wi-Fi, trust it" doesn't work for IoT anymore. Companies are moving toward <em>Zero Trust</em>—checking every device's identity constantly—while new regulations push manufacturers to ship signed firmware, safer defaults, and proper privacy controls.</li>
-      <li><strong>Skills I'll need to pick up:</strong> Public Key Infrastructure (PKI) and X.509 device certificates, secure elements/hardware roots of trust, identity-based segmentation, and knowing baseline guides like the OWASP IoT Top 10, NIST IR 8259, and ETSI EN 303 645.</li>
+      <li><strong>How it may change the role:</strong> Modern networks stretch across campus/office LANs, remote users, and cloud services, so assuming everything inside the perimeter is safe no longer works. Zero Trust practices emphasize continuous verification, tighter access boundaries, and stronger visibility across hybrid networks.</li>
+      <li><strong>What to learn to prepare:</strong> Core TCP/IP and routing/switching concepts, firewall and segmentation principles, identity/access fundamentals, and basic cloud networking concepts.</li>
     </ul>
   </section>
 
@@ -508,7 +516,8 @@
   <section id="sec-e">
     <h2><span class="sec-tag">05</span> My Transferable Skills and Competency Gaps</h2>
     <p>
-      Here's an honest look at where I stand right now compared to what entry-level IoT Security Engineer roles usually ask for:
+      As a student still building hands-on depth, I want to be realistic about what I already have exposure to
+      and which practical network security skills still need steady practice before graduation in October 2028.
     </p>
     <div class="table-wrap">
       <table>
@@ -523,46 +532,53 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong>Wireless &amp; Network Analysis</strong><br/>(Wi-Fi frames, TCP/IP, traffic inspection)</td>
-            <td>Intermediate</td>
-            <td>FYP ESP32 WIDS deauth flood monitor; Wireshark &amp; Kali Linux labs</td>
-            <td><span class="status-minor">Minor</span></td>
-            <td>Get better at automated rogue AP/spoofing detection and cutting down false positives in noisy Wi-Fi</td>
+            <td><strong>Networking &amp; Security Fundamentals</strong></td>
+            <td>Foundational</td>
+            <td>UniSZA coursework in networking, security fundamentals, cryptography, wireless, MANET/VANET, healthcare &amp; Touch 'n Go case studies</td>
+            <td><span class="status-growing">Developing</span></td>
+            <td>Turn theory into regular hands-on lab practice and deeper topology troubleshooting</td>
           </tr>
           <tr>
-            <td><strong>Embedded / IoT Prototyping</strong><br/>(Microcontrollers, sensors, dashboards)</td>
-            <td>Intermediate</td>
-            <td>ESP32 DevKit V1 / ESP8266 builds (Arduino IDE), Wokwi sims, Smart Server Rack Safety Monitor</td>
-            <td><span class="status-minor">Minor</span></td>
-            <td>Go past basic prototyping into hardened firmware (secure boot, encrypted storage, locked debug ports)</td>
+            <td><strong>Practical Network &amp; Firewall Configuration</strong></td>
+            <td>Foundational</td>
+            <td>Firewall concepts studied in network security coursework</td>
+            <td><span class="status-early">Needs Practice</span></td>
+            <td>Practise configuring network topologies, routing/switching, and firewall rules in simulation and lab exercises</td>
           </tr>
           <tr>
-            <td><strong>Web / App &amp; Vulnerability Testing</strong><br/>(OWASP mindset, bug hunting)</td>
-            <td>Beginner–Intermediate</td>
-            <td>DVWA &amp; Burp Suite lab (SQLi, DOM XSS); phishing simulation lab; Malaysia Testing Cup 2026 qualifier</td>
-            <td><span class="status-minor">Minor</span></td>
-            <td>Apply API/web testing habits directly to IoT companion dashboards and MQTT/REST endpoints</td>
-          </tr>
-          <tr>
-            <td><strong>Secure Communication &amp; PKI</strong><br/>(TLS, certificates, MQTT auth)</td>
+            <td><strong>Network Traffic Analysis &amp; Wireshark</strong></td>
             <td>Beginner</td>
-            <td>Basic network security coursework</td>
-            <td><span class="status-mod">Moderate</span></td>
-            <td>Hands-on practice setting up TLS/SSL, X.509 device certs, and authenticated MQTT on ESP32</td>
+            <td>Coursework exposure to network analysis and design</td>
+            <td><span class="status-early">Needs Practice</span></td>
+            <td>Learn Wireshark capture filters, display filters, and basic packet inspection on sample traffic</td>
           </tr>
           <tr>
-            <td><strong>Security Scripting &amp; Automation</strong><br/>(Python for parsing/analysis)</td>
-            <td>Beginner–Intermediate</td>
-            <td>Arduino C++ sketches and simple scripts</td>
-            <td><span class="status-mod">Moderate</span></td>
-            <td>Write Python scripts to parse PCAP/serial logs, group alerts, and generate quick summaries</td>
+            <td><strong>Linux Administration &amp; Security Scripting</strong></td>
+            <td>Beginner</td>
+            <td>Java programming and distributed computing coursework; basic scripting</td>
+            <td><span class="status-early">Needs Practice</span></td>
+            <td>Build comfort with Linux command-line administration and basic Python/security scripting</td>
           </tr>
           <tr>
-            <td><strong>Communication &amp; Documentation</strong><br/>(Explaining risks clearly)</td>
-            <td>Strong</td>
-            <td>14-slide FYP demo presentation; group Arup deepfake fraud report &amp; infographic; step-by-step lab notes</td>
-            <td><span class="status-minor">Minor</span></td>
-            <td>Practice turning academic notes into short, clear security reports managers can actually read</td>
+            <td><strong>SIEM Monitoring &amp; Incident Response</strong></td>
+            <td>Beginner</td>
+            <td>Case study analysis of security weaknesses and organizational impact</td>
+            <td><span class="status-early">Needs Practice</span></td>
+            <td>Explore security monitoring concepts, log review, and step-by-step incident response workflows</td>
+          </tr>
+          <tr>
+            <td><strong>Cloud Security &amp; Connected Device Basics</strong></td>
+            <td>Beginner</td>
+            <td>Wokwi &amp; ESP32 simulation, MQTT fundamentals, Blynk datastream setup</td>
+            <td><span class="status-early">Needs Practice</span></td>
+            <td>Build cloud security fundamentals alongside structured cybersecurity lab practice</td>
+          </tr>
+          <tr>
+            <td><strong>Testing, Documentation &amp; Design</strong></td>
+            <td>Developing</td>
+            <td>Meja Marmar testing (76th in Malaysia Testing Cup 2026 qualifier); Farmasi Ehsan Pasir Puteh design/poster work; technical notes</td>
+            <td><span class="status-growing">Developing</span></td>
+            <td>Connect structured bug-hunting habits and clear documentation directly to network security labs</td>
           </tr>
         </tbody>
       </table>
@@ -572,7 +588,10 @@
   <!-- SECTION F -->
   <section id="sec-f">
     <h2><span class="sec-tag">06</span> My Personal Career Development Plan</h2>
-    <p>A realistic 12-month plan to close my biggest gaps while finishing my degree:</p>
+    <p>
+      A realistic plan leading up to my expected graduation in <strong>October 2028</strong>, focused on steady
+      practice without claiming certifications or mastery I have not earned yet:
+    </p>
     <div class="table-wrap">
       <table>
         <thead>
@@ -585,34 +604,34 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong>Upgrade FYP WIDS to cut false positives</strong></td>
-            <td>Add automated traffic checks and rogue AP/spoofing detection to my ESP32 deauth monitor so it ignores legitimate nearby routers and hotspots.</td>
-            <td>Updated GitHub code, testbed comparison logs, and a demo clip</td>
-            <td>Months 1–3</td>
+            <td><strong>Strengthen networking, security &amp; simulation skills</strong></td>
+            <td>Review networking and security fundamentals while practising regularly with network simulation tools and firewall configuration exercises.</td>
+            <td>Saved lab topologies, configuration notes, and clear explanations</td>
+            <td>Next 3–6 months</td>
           </tr>
           <tr>
-            <td><strong>Close my TLS/MQTT &amp; device-auth gap</strong></td>
-            <td>Rebuild one IoT prototype connection using MQTT over TLS with client certificates instead of plaintext or basic auth.</td>
-            <td>Working ESP32 + Wireshark capture showing encrypted packets &amp; short write-up</td>
-            <td>Months 2–4</td>
+            <td><strong>Build Linux, Wireshark &amp; scripting basics</strong></td>
+            <td>Practise Linux command-line tasks, packet capture analysis in Wireshark, basic Python/security scripting, and guided cybersecurity labs.</td>
+            <td>Lab exercises, sample capture notes, and small scripts on GitHub</td>
+            <td>Next 4–9 months</td>
           </tr>
           <tr>
-            <td><strong>Get more comfortable with Python automation</strong></td>
-            <td>Build a small Python tool that reads serial/PCAP logs from the ESP32 WIDS and summarizes attack events automatically.</td>
-            <td>Public GitHub repo with clean code and sample output</td>
-            <td>Months 3–5</td>
+            <td><strong>Explore industry certifications</strong></td>
+            <td>Research exam objectives and study pathways for certifications such as Cisco CCNA and CompTIA Security+ (or other fitting qualifications) at a realistic pace.</td>
+            <td>Study notes, practice test progress, and a chosen certification roadmap</td>
+            <td>6–15 months</td>
           </tr>
           <tr>
-            <td><strong>Earn an entry-level security cert</strong></td>
-            <td>Stick to a steady study routine and take an industry cert like CompTIA Security+ (or Cisco CCNA / CyberOps Associate).</td>
-            <td>Official exam pass badge/certificate linked on CV and LinkedIn</td>
-            <td>Months 6–9</td>
+            <td><strong>Maintain a clear GitHub &amp; CV profile</strong></td>
+            <td>Organize coursework notes, simulation work, and testing/design experiences cleanly on GitHub and keep a clear CV updated.</td>
+            <td>Updated GitHub repository and current student CV</td>
+            <td>Ongoing to 2028</td>
           </tr>
           <tr>
-            <td><strong>Prepare for graduate/intern roles</strong></td>
-            <td>Clean up GitHub READMEs, update CV and LinkedIn with my FYP &amp; Malaysia Testing Cup 2026 experience, and apply to relevant roles.</td>
-            <td>Updated LinkedIn, CV PDF, and a list of submitted applications</td>
-            <td>Months 9–12</td>
+            <td><strong>Prepare for internship &amp; graduate roles</strong></td>
+            <td>Prepare for a network security or IT/security internship, gain practical experience, and build toward graduate roles before October 2028.</td>
+            <td>Internship application/experience records and interview readiness notes</td>
+            <td>Leading to Oct 2028</td>
           </tr>
         </tbody>
       </table>
@@ -623,33 +642,33 @@
   <section id="sec-g">
     <h2><span class="sec-tag">07</span> Personal Reflection</h2>
     <ul>
-      <li><strong>What I learned about this career:</strong> IoT Security Engineering isn't just about flashing code onto a board or running a scanner. You have to think about the whole setup—hardware, wireless frames, dashboard APIs, and alerts that actually make sense.</li>
-      <li><strong>How my view of network security changed:</strong> Before this, I mostly thought of network security as setting up routers, firewalls, and lab tools. Building a live ESP32 WIDS taught me that <em>real-world noise, false positives, and usability</em> matter just as much as catching an attack in a neat lab.</li>
-      <li><strong>Skills that help me get in the door:</strong> My hands-on ESP32/ESP8266 experience, Wireshark/Kali Linux workflow, methodical debugging, and habit of explaining tech in plain English give me a solid head start.</li>
-      <li><strong>My biggest gap right now:</strong> Doing proper <strong>encrypted communication and device identity</strong> (TLS, X.509 certificates, PKI, authenticated MQTT) plus stronger Python scripting to automate log analysis.</li>
-      <li><strong>My first step:</strong> Over the next two months, I'm going to keep pushing my ESP32 WIDS updates to GitHub and test at least one working MQTT/TLS setup on my own testbed.</li>
+      <li><strong>What I learned about Network Security Engineering:</strong> It is about protecting how systems and people communicate across networks—not just knowing theory, but understanding how configurations, monitoring, and vulnerabilities play out in real environments.</li>
+      <li><strong>How my understanding of network security developed:</strong> Moving from a Multimedia IT diploma (completed in 2024) into Computer Network Security at UniSZA—and working through case studies like healthcare data breaches and Touch 'n Go, Wokwi/ESP32/MQTT simulations, and testing Meja Marmar—helped me see security as a connected set of technical and management choices rather than a single tool.</li>
+      <li><strong>Existing skills that can help me enter this career:</strong> My curiosity, willingness to learn, troubleshooting habit in simulations and testing, attention to detail from design and testing work, and ability to write structured notes give me a helpful starting point.</li>
+      <li><strong>My biggest competency gaps:</strong> Practical hands-on configuration (networks and firewalls), Wireshark traffic analysis, Linux administration, SIEM/incident response habits, security scripting, and cloud security basics are all areas where I still need much more practice.</li>
+      <li><strong>What I intend to do next:</strong> Focus on building consistent weekly practice with networking fundamentals, simulation/lab exercises, Linux and Wireshark basics, and keeping my GitHub portfolio organized as I work toward an internship and my October 2028 graduation.</li>
     </ul>
   </section>
 
   <!-- SECTION H -->
   <section id="sec-h">
     <h2><span class="sec-tag">08</span> Supporting Evidence and References</h2>
-    <h3>Personal Projects &amp; Academic Evidence</h3>
+    <h3>Academic Work, Achievements &amp; Experience</h3>
     <ul>
-      <li><strong>Final Year Project (FYP):</strong> Lightweight ESP32 DevKit V1 Wireless Intrusion Detection System (WIDS) — 14-slide progress presentation and live IEEE 802.11 deauthentication flood monitoring demo (December 2026).</li>
-      <li><strong>IoT Hardware Prototype:</strong> Smart Server Rack Safety Monitor (sensors, indicators, Blynk dashboard, and Telegram/Gmail alerts).</li>
-      <li><strong>Web &amp; Network Security Labs:</strong> Kali Linux, Wireshark, Burp Suite, and DVWA labs covering SQL injection, DOM-based XSS, and phishing awareness simulation (October–November 2026).</li>
-      <li><strong>Competition &amp; Group Work:</strong> Malaysia Testing Cup 2026 – Malaysia Qualifier (World Best Tester, exploratory bug hunting &amp; formal Test Plan); Collaborative Special Topic Report &amp; Infographic on the 2024 Arup deepfake fraud case (December 2026).</li>
-      <li><strong>Links:</strong> GitHub: <code>github.com/njmi19</code> | <em>(Add your LinkedIn URL, CV PDF, and screenshots of real job ads or certificates here before final submission.)</em></li>
+      <li><strong>Academic Background:</strong> Diploma in Information Technology (Multimedia), completed in 2024; currently enrolled in Bachelor of Science in Computer (Computer Network Security) with Honours, Faculty of Informatics and Computing, UniSZA (expected graduation: October 2028).</li>
+      <li><strong>Coursework &amp; Case Studies:</strong> Network Security Fundamentals (including a healthcare data breach case study and firewall concepts), Security Management Case Study (Touch 'n Go), Distributed Computing System (Java programming), and academic exposure to Cryptography, Network Analysis and Design, Wireless Communication, and MANET/VANET research.</li>
+      <li><strong>IoT Simulation:</strong> Wokwi and ESP32 simulation work covering MQTT fundamentals, Blynk datastream configuration, and troubleshooting simulation/programming errors.</li>
+      <li><strong>Software Testing Achievement:</strong> Participated in World Best Tester / Malaysia Testing Cup 2026 testing the Meja Marmar food court application, achieving 76th place in the Malaysia Qualifier.</li>
+      <li><strong>Internship / Work Experience:</strong> Farmasi Ehsan Pasir Puteh — media/promotional tasks including designing promotional visuals for medicine sales, editing posters and banners, and occasionally arranging medicine.</li>
+      <li><strong>Evidence Slots to Attach Later:</strong> Diploma and academic records, Wokwi simulation screenshots, Meja Marmar testing notes/results, research/case study files, CV/resume, LinkedIn profile, and future internship/training certificates.</li>
     </ul>
 
-    <h3>Industry Standards &amp; References</h3>
+    <h3>References &amp; Career Resources</h3>
     <ul>
-      <li>OWASP Foundation — <em>OWASP Internet of Things (IoT) Top 10</em> (reference for common IoT vulnerabilities and secure defaults).</li>
-      <li>NIST — <em>Foundational Cybersecurity Activities for IoT Device Manufacturers (NIST IR 8259)</em>.</li>
-      <li>ETSI — <em>ETSI EN 303 645: Cyber Security for Consumer Internet of Things</em>.</li>
-      <li>IEEE — <em>IEEE 802.11 Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications</em> (management frames and deauthentication mechanisms).</li>
-      <li>CompTIA — <em>CompTIA Security+ Certification Exam Objectives</em> &amp; Cisco — <em>CCNA / CyberOps Associate</em> pathways.</li>
+      <li>Cisco — <em>CCNA Certification and Networking Fundamentals Overview</em>.</li>
+      <li>CompTIA — <em>CompTIA Security+ Certification Overview and Security Domains</em>.</li>
+      <li>NIST — <em>Zero Trust Architecture (SP 800-207)</em> and network security guidance.</li>
+      <li>OWASP Foundation — <em>Web Application and Security Testing Resources</em>.</li>
     </ul>
   </section>
 
