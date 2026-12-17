@@ -6,19 +6,21 @@
   <title>Najmi | CSA30203 Individual E-Portfolio</title>
   <style>
     :root {
-      --bg: #090d16;
-      --surface: rgba(17, 24, 39, 0.88);
-      --surface-hover: rgba(24, 35, 56, 0.96);
-      --surface-alt: rgba(15, 23, 42, 0.72);
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --cyan: #22d3ee;
-      --cyan-soft: rgba(34, 211, 238, 0.12);
-      --amber: #f59e0b;
-      --amber-soft: rgba(245, 158, 11, 0.14);
-      --emerald: #34d399;
-      --border: rgba(148, 163, 184, 0.18);
-      --border-glow: rgba(34, 211, 238, 0.45);
+      --bg: #0c0b14;
+      --surface: rgba(22, 20, 38, 0.88);
+      --surface-hover: rgba(31, 28, 52, 0.96);
+      --surface-alt: rgba(18, 16, 32, 0.74);
+      --text: #f1effa;
+      --muted: #a39ec2;
+      --violet: #a78bfa;
+      --violet-bright: #c4b5fd;
+      --violet-soft: rgba(167, 139, 250, 0.13);
+      --mauve: #c084fc;
+      --mauve-soft: rgba(192, 132, 252, 0.13);
+      --teal: #67e8f9;
+      --emerald: #6ee7b7;
+      --border: rgba(167, 139, 250, 0.16);
+      --border-glow: rgba(167, 139, 250, 0.42);
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
@@ -34,35 +36,35 @@
       position: relative;
     }
 
-    /* Ambient background glow */
+    /* Soft calming ambient glow */
     .bg-orb {
       position: fixed;
       border-radius: 50%;
-      filter: blur(110px);
+      filter: blur(120px);
       pointer-events: none;
       z-index: -1;
-      opacity: 0.45;
-      animation: floatOrb 14s ease-in-out infinite alternate;
+      opacity: 0.42;
+      animation: floatOrb 15s ease-in-out infinite alternate;
     }
     .orb-1 {
-      width: 420px;
-      height: 420px;
-      background: radial-gradient(circle, rgba(34, 211, 238, 0.28), transparent 70%);
+      width: 440px;
+      height: 440px;
+      background: radial-gradient(circle, rgba(139, 92, 246, 0.24), transparent 72%);
       top: -120px;
-      left: -100px;
+      left: -110px;
     }
     .orb-2 {
       width: 460px;
       height: 460px;
-      background: radial-gradient(circle, rgba(245, 158, 11, 0.22), transparent 70%);
-      bottom: 5%;
+      background: radial-gradient(circle, rgba(103, 232, 249, 0.14), transparent 72%);
+      bottom: 6%;
       right: -140px;
-      animation-delay: -6s;
+      animation-delay: -7s;
     }
 
     @keyframes floatOrb {
       0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(35px, 28px) scale(1.08); }
+      100% { transform: translate(32px, 24px) scale(1.06); }
     }
 
     /* Scroll progress bar */
@@ -72,7 +74,7 @@
       left: 0;
       height: 3px;
       width: 0%;
-      background: linear-gradient(90deg, var(--cyan), var(--amber));
+      background: linear-gradient(90deg, var(--violet), var(--teal));
       z-index: 200;
       transition: width 0.12s linear;
     }
@@ -80,9 +82,9 @@
     header {
       position: relative;
       background:
-        radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.16), transparent 45%),
-        radial-gradient(circle at 85% 30%, rgba(245, 158, 11, 0.15), transparent 45%),
-        linear-gradient(160deg, #0b1222 0%, #111c33 55%, #191826 100%);
+        radial-gradient(circle at 22% 20%, rgba(167, 139, 250, 0.16), transparent 46%),
+        radial-gradient(circle at 82% 28%, rgba(192, 132, 252, 0.12), transparent 46%),
+        linear-gradient(160deg, #100e1d 0%, #19152e 55%, #131124 100%);
       border-bottom: 1px solid var(--border);
       padding: 3.6rem 1.5rem 2.75rem;
       text-align: center;
@@ -92,9 +94,9 @@
       display: inline-block;
       padding: 0.3rem 0.95rem;
       border-radius: 999px;
-      background: var(--amber-soft);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      color: #fcd34d;
+      background: var(--violet-soft);
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      color: var(--violet-bright);
       font-size: 0.8rem;
       font-weight: 600;
       letter-spacing: 0.04em;
@@ -106,7 +108,7 @@
       font-size: clamp(1.85rem, 4vw, 2.55rem);
       font-weight: 750;
       letter-spacing: -0.02em;
-      background: linear-gradient(90deg, #ffffff 0%, var(--cyan) 60%, #fcd34d 100%);
+      background: linear-gradient(90deg, #f8f7ff 0%, var(--violet-bright) 58%, var(--teal) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       margin-bottom: 0.5rem;
@@ -130,7 +132,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(9, 13, 22, 0.84);
+      background: rgba(12, 11, 20, 0.85);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
       padding: 0.65rem 1rem;
@@ -143,9 +145,9 @@
     nav a {
       color: var(--muted);
       text-decoration: none;
-      font-size: 0.84rem;
+      font-size: 0.85rem;
       font-weight: 500;
-      padding: 0.3rem 0.65rem;
+      padding: 0.32rem 0.72rem;
       border-radius: 8px;
       border: 1px solid transparent;
       transition: all 0.25s var(--ease);
@@ -153,9 +155,9 @@
 
     nav a:hover,
     nav a.active {
-      color: var(--cyan);
-      background: var(--cyan-soft);
-      border-color: rgba(34, 211, 238, 0.3);
+      color: var(--violet-bright);
+      background: var(--violet-soft);
+      border-color: rgba(167, 139, 250, 0.32);
       transform: translateY(-1px);
     }
 
@@ -172,7 +174,7 @@
       border-radius: 16px;
       padding: 1.85rem;
       margin-bottom: 1.85rem;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
       opacity: 0;
       transform: translateY(22px);
       transition:
@@ -188,8 +190,8 @@
     }
 
     section:hover {
-      border-color: rgba(148, 163, 184, 0.32);
-      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.36);
+      border-color: rgba(167, 139, 250, 0.3);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.38);
     }
 
     h2 {
@@ -197,7 +199,7 @@
       align-items: center;
       gap: 0.65rem;
       font-size: 1.32rem;
-      color: #f8fafc;
+      color: #f8f7ff;
       margin-bottom: 1.1rem;
       padding-bottom: 0.6rem;
       border-bottom: 1px solid var(--border);
@@ -208,20 +210,20 @@
       font-weight: 700;
       padding: 0.2rem 0.55rem;
       border-radius: 6px;
-      background: var(--cyan-soft);
-      color: var(--cyan);
-      border: 1px solid rgba(34, 211, 238, 0.3);
+      background: var(--violet-soft);
+      color: var(--violet-bright);
+      border: 1px solid rgba(167, 139, 250, 0.3);
     }
 
     h3 {
       font-size: 1.06rem;
       margin: 1.15rem 0 0.45rem;
-      color: #f8fafc;
+      color: #f8f7ff;
     }
 
-    p { margin-bottom: 0.85rem; color: #dbe4f0; }
+    p { margin-bottom: 0.85rem; color: #e2dff2; }
     ul { margin: 0.4rem 0 1rem 1.3rem; }
-    li { margin-bottom: 0.4rem; color: #dbe4f0; }
+    li { margin-bottom: 0.4rem; color: #e2dff2; }
     li strong { color: #ffffff; }
 
     .grid {
@@ -234,34 +236,34 @@
     .card {
       background: var(--surface-alt);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--cyan);
+      border-top: 3px solid var(--violet);
       border-radius: 12px;
       padding: 1.25rem;
       transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), background 0.28s var(--ease), box-shadow 0.28s var(--ease);
     }
 
-    .card:nth-child(2) { border-top-color: var(--amber); }
-    .card:nth-child(3) { border-top-color: var(--emerald); }
+    .card:nth-child(2) { border-top-color: var(--mauve); }
+    .card:nth-child(3) { border-top-color: var(--teal); }
 
     .card:hover {
       transform: translateY(-5px);
       background: var(--surface-hover);
       border-color: var(--border-glow);
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.38);
     }
 
-    .card h3 { margin-top: 0; color: var(--cyan); margin-bottom: 0.65rem; }
-    .card:nth-child(2) h3 { color: #fcd34d; }
-    .card:nth-child(3) h3 { color: var(--emerald); }
+    .card h3 { margin-top: 0; color: var(--violet-bright); margin-bottom: 0.65rem; }
+    .card:nth-child(2) h3 { color: #e9d5ff; }
+    .card:nth-child(3) h3 { color: var(--teal); }
     .card p { font-size: 0.92rem; margin-bottom: 0.6rem; }
 
     .highlight {
-      border-left: 4px solid var(--amber);
-      background: linear-gradient(90deg, rgba(245, 158, 11, 0.12), rgba(15, 23, 42, 0.65));
+      border-left: 4px solid var(--violet);
+      background: linear-gradient(90deg, rgba(167, 139, 250, 0.14), rgba(18, 16, 32, 0.72));
       padding: 0.95rem 1.15rem;
       border-radius: 0 10px 10px 0;
       margin: 0.5rem 0 1.1rem;
-      color: #fef3c7;
+      color: var(--violet-bright);
     }
 
     .table-wrap {
@@ -279,7 +281,7 @@
 
     th, td {
       border-bottom: 1px solid var(--border);
-      border-right: 1px solid rgba(148, 163, 184, 0.1);
+      border-right: 1px solid rgba(167, 139, 250, 0.1);
       padding: 0.78rem 0.85rem;
       text-align: left;
       vertical-align: top;
@@ -289,24 +291,24 @@
     tr:last-child td { border-bottom: none; }
 
     th {
-      background: rgba(15, 23, 42, 0.95);
-      color: var(--cyan);
+      background: rgba(16, 14, 29, 0.95);
+      color: var(--violet-bright);
       font-weight: 600;
       letter-spacing: 0.01em;
     }
 
     tbody tr { transition: background 0.2s ease; }
-    tbody tr:hover { background: rgba(34, 211, 238, 0.06); }
+    tbody tr:hover { background: rgba(167, 139, 250, 0.07); }
 
     .status-minor { color: var(--emerald); font-weight: 600; }
-    .status-mod { color: #fcd34d; font-weight: 600; }
+    .status-mod { color: #e9d5ff; font-weight: 600; }
 
     code {
-      background: rgba(15, 23, 42, 0.9);
+      background: rgba(16, 14, 29, 0.9);
       border: 1px solid var(--border);
       padding: 0.15rem 0.45rem;
       border-radius: 6px;
-      color: var(--cyan);
+      color: var(--violet-bright);
       font-size: 0.88em;
     }
 
@@ -340,14 +342,14 @@
 </header>
 
 <nav id="topNav">
-  <a href="#sec-a" class="active">(a) Background</a>
-  <a href="#sec-b">(b) Career Exploration</a>
-  <a href="#sec-c">(c) Selected Career</a>
-  <a href="#sec-d">(d) Future Prospects</a>
-  <a href="#sec-e">(e) Skills &amp; Gaps</a>
-  <a href="#sec-f">(f) Development Plan</a>
-  <a href="#sec-g">(g) Reflection</a>
-  <a href="#sec-h">(h) Evidence &amp; References</a>
+  <a href="#sec-a" class="active">Background</a>
+  <a href="#sec-b">Career Exploration</a>
+  <a href="#sec-c">Selected Career</a>
+  <a href="#sec-d">Future Prospects</a>
+  <a href="#sec-e">Skills &amp; Gaps</a>
+  <a href="#sec-f">Development Plan</a>
+  <a href="#sec-g">Reflection</a>
+  <a href="#sec-h">Evidence &amp; References</a>
 </nav>
 
 <main>
@@ -638,7 +640,6 @@
       sections.forEach((sec) => sec.classList.add("is-visible"));
     }
 
-    // Fallback in case a fast jump lands on a section before observer fires
     setTimeout(() => {
       sections.forEach((sec) => {
         if (sec.getBoundingClientRect().top < window.innerHeight * 0.95) {
